@@ -18,7 +18,7 @@ Most institutions have systems that track outputs such as papers and grants, but
 
 This lack of recognition also makes it harder for individual RSEs to gain promotion, change jobs and be recognised as technical experts, impeding their careers.
 
-**Project ERIS** aims to address this evidence gap by developing a replicable methodology that RSE teams can use to measure the impact of their activities. It will explore the diverse contributions of RSEs, identify currently neglected activities and propose ways to measure them.
+[**Project ERIS**](https://discourse-network.github.io/projects/2-53-project-ERIS/) aims to address this evidence gap by developing a replicable methodology that RSE teams can use to measure the impact of their activities. It will explore the diverse contributions of RSEs, identify currently neglected activities and propose ways to measure them.
 
 ## About the Workshop
 
