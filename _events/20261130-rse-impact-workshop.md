@@ -26,12 +26,8 @@ Project ERIS (Evaluating RSE Impact and Scope), funded by DisCouRSE, will organi
 
 This workshop marks the kickoff of the project. By bringing together people from teams with different structures and operating models, participants will explore how these factors affect impact.
 
-The goal of the workshop is to produce a draft impact protocol that can then be tested on a real RSE team.
-
-## Target Audience
-
-We are looking for motivated RSE leaders and senior RSEs with a good understanding of their team and the RSE community in general.
+The goal of the workshop is to produce a draft impact protocol that can then be tested on a real RSE team. We are looking for motivated RSE leaders and senior RSEs with a good understanding of their team and the RSE community in general.
 
 ## Registration
 
-[Register for the works
+[Register for the workshop](https://forms.gle/MJHPFc1gyMg7MnFE7).
