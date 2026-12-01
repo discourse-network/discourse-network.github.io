@@ -8,9 +8,6 @@ categories:
   - training
 ---
 
----
-## Paid cultural-sector leadership development opportunity for dRTPs
-
 Would you like to lead a research pilot in the digital arts and humanities? Are you keen to develop your leadership skills, work with cultural organisations and deliver real-world impact?
 
 Digital Research Technical Professionals (dRTPs) are invited to apply to lead small research pilots exploring how digital cataloguing tools can offer an alternative to traditional audience surveys in the performing arts. No previous arts and humanities experience is required, and applications are welcome from dRTPs from any disciplinary background.
