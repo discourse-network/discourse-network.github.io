@@ -35,4 +35,6 @@ This is an opportunity to gain practical leadership experience, build connection
 
 ## Interested in taking part?
 
-To find out more or arrange an informal discussion, contact [William Haese-Hill](mailto:William.Haese-Hill@glasgow.ac.uk).
+To find out more or arrange an informal discussion, contact [William Haese-Hill](mailto:William.Haese-Hill@glasgow.ac.uk). 
+
+**Deadline to apply: 11 December 2026.**
