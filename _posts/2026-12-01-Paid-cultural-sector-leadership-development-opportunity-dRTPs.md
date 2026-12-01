@@ -29,7 +29,7 @@ Pilots are planned for **January-February 2027** and can be run entirely remotel
 
 ## About the project
 
-Participants will be part of a University of Glasgow research project funded by [DisCouRSE](https://discourse-network.github.io/) and aligned with the [DIRECT framework](https://directframework.com/framework/overview) for leadership development.
+Participants will be part of a University of Glasgow research project funded by DisCouRSE and aligned with the [DIRECT framework](https://directframework.com/framework/overview) for leadership development.
 
 This is an opportunity to gain practical leadership experience, build connections within the cultural sector and contribute to research exploring new, localised approaches to capturing audience engagement data.
 
