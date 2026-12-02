@@ -80,6 +80,7 @@ jobs:
             --header 'Accept: text/html'
             --accept 200..300,403,405,503,999
             --accept-timeouts
+            --max-concurrency 5
             --insecure
             --exclude '^https://x.com/intent/tweet'
             --exclude '^https://www.linkedin.com/shareArticle'
@@ -91,6 +92,7 @@ jobs:
             --exclude '^https://www.linkedin.com/in/louisemsaul339824/'
             --exclude '^https://www.businessballs.com/'
             --exclude '^https://www.ariel-datachallenge.space/exohack-london/'
+            --exclude '^https://www.youtube.com/user/softwaresaved'
           fail: true
           jobSummary: true
           format: markdown
