@@ -16,3 +16,5 @@ A [participant information sheet with more details is available online](/assets/
 as are [the questions we will cover](/assets/docs/RTP-group-leaders-interview-questions.pdf).
 The study has been approved by UCL Research Ethics Committee (Approval ID Number: 1615).
 If you are leading a group of digital RTPs, of any kind, and would like to be interviewed, then [contact us](mailto:arc.discourse@ucl.ac.uk) and we’ll arrange a suitable time.
+
+Presentations of the results so far have been given at [RSE Con 2026](https://rsecon26.society-rse.org/) ([slides](https://doi.org/10.5281/zenodo.22274120)) and [CIUK 2026](https://www.sc.stfc.ac.uk/ciuk-2026/) ([slides](https://doi.org/10.5281/zenodo.24791647)).
