@@ -1,7 +1,7 @@
 ---
 title: "Recognising and rewarding training activity in dRTP roles and departments"
 start-date: 2026-01-01
-date: 2026-12-31
+date: 2027-02-28
 layout: project
 lead: Samantha Ahern
 lead-org: UCL
