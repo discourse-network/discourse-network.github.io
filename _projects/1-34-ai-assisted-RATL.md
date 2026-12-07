@@ -1,7 +1,7 @@
 ---
 title: "Responsible AI-Assisted Technical Leadership (RATL)"
 start-date: 2026-01-01
-date: 2026-12-31
+date: 2027-01-31
 layout: project
 lead: Kamilla Kopec-Harding
 lead-org: University of Birmingham
