@@ -110,6 +110,9 @@ For researching our idea, is there anything we can read that outlines the common
 Could you explain what “funded at 80% of fEC” means?
 : Each UK institution calculates the full economic cost of research to them.  This varies between each institution as costs differ between them.  To run a research project there are many other costs beyond those directly related to the project (such as paying salaries for the staff working on that project).  For example, the costs of the building the people work in, support staff, estates management, etc.  These comprise the “indirect” costs associated with the research project.  UK public research funders don’t cover 100% of those costs - they will only cover 80% of the total budget including them.  We have some [tables and guidance on our funding call webpage](/funding/round-3#funding-and-duration) and a [separate guidance document explaining this in more detail](/funding/guide).
 
+Can UK business or third sector organisations claim 100% of their eligible costs?
+: Yes. While UK research organisations are funded at 80% fEC, other organisations are exceptions to this rule. Note that there are [restrictions on which costs are eligible according to organisation type](/funding/round-3#business-third-sector-or-government-body-collaborations) and on the proportion of the project budget that can be treated in this fashion.
+
 Can projects in this round last less than a year?
 : Yes. They cannot last beyond the end date specified but may finish earlier.
 
