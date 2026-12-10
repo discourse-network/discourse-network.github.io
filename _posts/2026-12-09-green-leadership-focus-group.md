@@ -7,7 +7,9 @@ categories:
   
 ---
 
-On 17 November 2026, the DisCouRSE and NetDRIVE Network Plus projects brought together digital Research Technical Professionals (dRTPs), researchers and sustainability specialists at the Bayes Centre, University of Edinburgh, for a focus group exploring **“Defining Green Leadership in Digital Research”**.
+On 17 November 2026, the DisCouRSE and NetDRIVE Network Plus projects brought together digital Research Technical Professionals (dRTPs), researchers and sustainability specialists at the Bayes Centre, University of Edinburgh, for a focus group exploring **“Defining Green Leadership in Digital Research”**. 
+
+The focus group was led by **Kirsty Pringle (DisCouRSE Lead, University of Edinburgh)** and **Liz Ing-Simmons (King’s College London)**.
 
 The event examined how dRTPs can influence environmental sustainability across digital research, including the role they play in shaping technical practices, improving workflows and encouraging more sustainable approaches to research computing.
 
