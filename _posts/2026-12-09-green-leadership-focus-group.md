@@ -1,6 +1,6 @@
 ---
 title: " DisCouRSE Focus Group Explores Green Leadership in Digital Research"
-summary-image: "/assets/images/RSE-26.png"
+summary-image: "/assets/images/green-focus.jpeg
 summary-image-desc: "DisCouRSE Network+ Logo"  # Used for alt tag on the image; important for accessibility
 categories:
   - events
