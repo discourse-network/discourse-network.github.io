@@ -1,7 +1,7 @@
 ---
 title: "Building a Community of Research Community Leaders"
 start-date: 2026-11-01
-date: 2027-07-31
+date: 2027-11-30
 layout: project
 lead: Lyndsey Ballantyne
 lead-org: University of Southampton
