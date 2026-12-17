@@ -9,7 +9,7 @@ categories:
 
 On 24 November 2026, the DisCouRSE project brought together digital Research Technical Professionals (dRTPs) and Professional Research Investment and Strategy Managers (PRISMs) at King's College London for a focus group exploring **The dRTP-PRISM Interface**.
 
-The focus group was led by Pamela Mellen and Alessandra Esposito (King's College London). It was organised as a satellite event of the national [PRISM Network Conference 2026](https://discourse-network.github.io/events/202611-prism-network-conference%20/), which this year explored the evolving role of PRISMs in digital research. Scheduling the focus group alongside the conference was a deliberate decision, allowing attendees to consolidate their travel and enabling a broader range of participants to take part.
+The focus group was led by Pamela Mellen and Alessandra Esposito (King's College London). It was organised as a satellite event of the national [PRISM Network Conference 2026](https://www.pris-managers.ac.uk/prism-network-conference-2026), which this year explored the evolving role of PRISMs in digital research. Scheduling the focus group alongside the conference was a deliberate decision, allowing attendees to consolidate their travel and enabling a broader range of participants to take part.
 
 The event aimed to explore the challenges surrounding collaboration between dRTPs and research project teams. As research becomes increasingly digital, a wider range of disciplines and projects are looking to engage dRTP teams, with PRISMs uniquely positioned to help facilitate these collaborations.
 
