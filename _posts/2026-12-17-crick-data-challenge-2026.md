@@ -7,7 +7,7 @@ categories:
   
 ---
 
-In November, around 70 dRTPs, biologists and clinicians from different fields came together at the Francis Crick Institute for the 2026 Crick Data Challenge. Here is what happened in its ninth edition.
+In November, around 70 dRTPs, biologists and clinicians from different fields came together at the Francis Crick Institute for the ninth edition of the Crick Data Challenge (CDC). Organised by Sara Salgueiro Torres, alongside Rebecca Walker and Ananya Bhalla, whose project received funding through Round 2 of the [DisCouRSE Flexible Fund](https://discourse-network.github.io/projects/2-49-crick-data-challenge/), the 2026 event brought together researchers and technical specialists to collaborate, share expertise and tackle real-world challenges in biomedical research. The event helped strengthen connections and collaboration across the dRTP community
 
 ## What is the Crick Data Challenge?
 
@@ -62,6 +62,4 @@ Attendees also highlighted the value of making new connections and developing co
 
 "Because there is no prize money on the table, everyone is more openminded and wants to talk about their projects and what kind of problems they are facing." – CDC 2026 participant
 
-## Thank you
 
-Thank you to the **DisCouRSE NetworkPlus** for supporting this year's edition and its efforts to support the dRTP community!
