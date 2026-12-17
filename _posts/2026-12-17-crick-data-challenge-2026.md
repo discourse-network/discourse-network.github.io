@@ -62,9 +62,7 @@ Attendees also highlighted the value of making new connections and developing co
 
 "Because there is no prize money on the table, everyone is more openminded and wants to talk about their projects and what kind of problems they are facing." – CDC 2026 participant
 
-## Thank you
-
-Thank you to **DisCouRSE NetworkPlus** for supporting this year's edition through the Flexible Fund and for helping strengthen and support the dRTP community!
+##  Find out more
 
 To find out more about the Crick Data Challenge, visit the [Crick Data Challenge website](https://crickdatachallenge.github.io/website/), or get in touch with [Sara](mailto:sara.salgueirotorres@crick.ac.uk) or the wider [CDC organising committee](mailto:data-challenge@crick.ac.uk).
 
