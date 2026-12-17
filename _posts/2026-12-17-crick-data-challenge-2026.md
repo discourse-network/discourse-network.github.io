@@ -7,7 +7,7 @@ categories:
   
 ---
 
-In November, around 70 dRTPs, biologists and clinicians from different fields came together at the Francis Crick Institute for the ninth edition of the Crick Data Challenge (CDC). Organised by Sara Salgueiro Torres, alongside Rebecca Walker and Ananya Bhalla, whose project received funding through Round 2 of the [DisCouRSE Flexible Fund](https://discourse-network.github.io/projects/2-49-crick-data-challenge/), the 2026 event brought together researchers and technical specialists to collaborate, share expertise and tackle real-world challenges in biomedical research. The event helped strengthen connections and collaboration across the dRTP community
+In November, around 70 dRTPs, biologists and clinicians from different fields came together at the [Francis Crick Institute](https://www.crick.ac.uk/?gad_source=1&gad_campaignid=10428996213&gbraid=0AAAAADFnexZbiSly0Q51_OzyUYqWIhBgO&gclid=Cj0KCQiArY7ZBhDqARIsAOXx0o09B3yIL3xvRWGFxanQ0aV5Gt-5y4ZgyxPUJOzy2C6j4bRTqIoF8Q0aAtvPEALw_wcB) for the ninth edition of the Crick Data Challenge (CDC). Organised by Sara Salgueiro Torres, alongside Rebecca Walker and Ananya Bhalla, whose project received funding through Round 2 of the [DisCouRSE Flexible Fund](https://discourse-network.github.io/projects/2-49-crick-data-challenge/), the 2026 event brought together researchers and technical specialists to collaborate, share expertise and tackle real-world challenges in biomedical research. The event helped strengthen connections and collaboration across the dRTP community
 
 ## What is the Crick Data Challenge?
 
@@ -62,4 +62,9 @@ Attendees also highlighted the value of making new connections and developing co
 
 "Because there is no prize money on the table, everyone is more openminded and wants to talk about their projects and what kind of problems they are facing." – CDC 2026 participant
 
+## Thank you
+
+Thank you to **DisCouRSE NetworkPlus** for supporting this year's edition through the Flexible Fund and for helping strengthen and support the dRTP community!
+
+To find out more about the Crick Data Challenge, visit the [Crick Data Challenge website](https://crickdatachallenge.github.io/website/), or get in touch with [Sara](mailto:sara.salgueirotorres@crick.ac.uk) or the wider [CDC organising committee](mailto:data-challenge@crick.ac.uk).
 
