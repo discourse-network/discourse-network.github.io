@@ -31,5 +31,5 @@ Confirmed rapporteurs from other UK institutions contributing to the closing pan
 
 **The event is currently by invitation only.** If you are interested in the topics or would like to enquire about attending, please contact the organisers:
 
-- **Arianna Ciula**, Director of KDL and DisCouRSE/STEP-UP Co-Lead: [arianna.ciual@kcl.ac.uk](mailto:arianna.ciual@kcl.ac.uk).
-- **James Smithies**, Director of HDRH and DisCouRSE International Partner: [james.smithies@anu.edu.au](mailto:james.smithies@anu.edu.au).
+- [**Arianna Ciula**](mailto:arianna.ciual@kcl.ac.uk), Director of KDL and DisCouRSE/STEP-UP Co-Lead.
+- [**James Smithies**](mailto:james.smithies@anu.edu.au), Director of HDRH and DisCouRSE International Partner.
